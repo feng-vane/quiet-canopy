@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P01
+  m_EditorClassIdentifier: 
+  id: P01
+  title: "\u87BA\u65CB\u706F\u5FC3\u8349"
+  description: "\u9002\u5408\u660E\u4EAE\u4F4D\u7F6E\uFF0C\u6839\u90E8\u559C\u6B22\u6301\u7EED\u6E7F\u6DA6\u3002\u5377\u66F2\u90E8\u5206\u662F\u830E\u3002
+    \u5E7C\u682A\u53EA\u6709\u51E0\u6839\u77ED\u830E\uFF1B\u6210\u682A\u62BD\u51FA\u9519\u843D\u7684\u87BA\u65CB\u7EBF\u3002"
+  materials: "\u626D\u66F2\u5706\u830E"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 0.71 \u7C73 \xB7 \u51A0\u5E45 0.40 \xD7 0.40
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P01_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 5058871036316904638, guid: 01e31d72a48caa74d96334ab722d7b58, type: 3}
+  stages:
+  - {fileID: 5058871036316904638, guid: 01e31d72a48caa74d96334ab722d7b58, type: 3}
+  - {fileID: 6927638670603823517, guid: 2b18b5be71026674dadab07d4a0dbb00, type: 3}
+  - {fileID: 1563551859806866578, guid: 844290d88ad59234b878ba957886f80a, type: 3}
+  thumbnail: {fileID: 2800000, guid: db582d798b6d77145867e741b8e1dfd7, type: 3}
+  botany:
+    latin: "Juncus effusus \u2018Spiralis\u2019"
+    form: "\u626D\u66F2\u5706\u830E"
+    lightLabel: "\u660E\u4EAE\u6F6E\u6E7F"
+    habit: "\u9002\u5408\u660E\u4EAE\u4F4D\u7F6E\uFF0C\u6839\u90E8\u559C\u6B22\u6301\u7EED\u6E7F\u6DA6\u3002\u5377\u66F2\u90E8\u5206\u662F\u830E\u3002"
+    change: "\u5E7C\u682A\u53EA\u6709\u51E0\u6839\u77ED\u830E\uFF1B\u6210\u682A\u62BD\u51FA\u9519\u843D\u7684\u87BA\u65CB\u7EBF\u3002"
+    days: 1
+    potScale: 0.49
+    planterGlaze: {fileID: 0}
+    adultViews:
+    - {fileID: 2800000, guid: db582d798b6d77145867e741b8e1dfd7, type: 3}
+    - {fileID: 2800000, guid: 20ce4ea8fde9721449d419511d97ac26, type: 3}
+    - {fileID: 2800000, guid: 9b9855115e64cab4f8fb605b0cde904c, type: 3}
+  fusion: 0
+  footprint: {x: 0.4018, y: 0.4018}
+  height: 0.7128043
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.65, y: 1}

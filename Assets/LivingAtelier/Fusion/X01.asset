@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: X01
+  m_EditorClassIdentifier: 
+  id: X01
+  title: "\u94C1\u7EBF\u83B2\u82B1\u5C4F"
+  description: "\u5E95\u5EA7\u662F\u4E00\u6574\u6761\u79CD\u690D\u5E8A\u3002\u4E09\u682A\u94C1\u7EBF\u83B2\u4ECE\u4E0D\u540C\u6839\u70B9\u6500\u9644\u659C\u7D22\uFF0C\u4E73\u767D\u3001\u85D5\u7C89\u3001\u6DE1\u7D2B\u7684\u82B1\u6CBF\u5404\u81EA\u679D\u6761\u6210\u7C07\u5F00\u653E\u3002"
+  materials: "\u80E1\u6843\u6728\u3001\u6DF1\u8272\u7EC6\u6746\u3001\u9EC4\u94DC\u6A2A\u4E1D"
+  dimensions: "\u6210\u719F\u9884\u7559\u30002.60 \xD7 0.36 \u7C73"
+  placementRule: "\u843D\u5730\u9648\u5217\uFF0C\u7ED9\u6210\u719F\u679D\u53F6\u548C\u4E3B\u901A\u9053\u7559\u51FA\u51C0\u7A7A\u3002"
+  sourceRecord: "\u672C\u5DE5\u7A0B\u5B9A\u5236 \xB7 SourceArt/Fusion/FusionTrellis.blend"
+  wing: 2
+  prefab: {fileID: 971408348257877091, guid: 21178a14b79a9804583ba6140338e452, type: 3}
+  stages: []
+  thumbnail: {fileID: 0}
+  botany:
+    latin: 
+    form: "\u4E09\u8272\u82B1\u85E4"
+    lightLabel: 
+    habit: 
+    change: "\u69FD\u8FB9\u4E09\u682A\u5AE9\u85E4 \u2192 \u5148\u62BD\u68A2\uFF0C\u62B5\u8FBE\u5206\u53C9\u540E\u518D\u4FA7\u751F\u590D\u53F6
+      \u2192 \u4E09\u8272\u82B1\u7C07\u4EA4\u7EC7\u81F3\u9876\u8FB9\u4E0E\u4E24\u7AEF\uFF0C\u7559\u4E0B\u96F6\u661F\u5929\u5149\u3002"
+    days: 1
+    potScale: 0.82
+    adultViews: []
+  fusion: 1
+  footprint: {x: 2.6, y: 0.36}
+  height: 2.03
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0, y: 0}

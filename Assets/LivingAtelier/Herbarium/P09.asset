@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P09
+  m_EditorClassIdentifier: 
+  id: P09
+  title: "\u9E64\u671B\u5170"
+  description: "\u559C\u660E\u4EAE\u9633\u5149\u3001\u6E29\u6696\u73AF\u5883\u548C\u826F\u597D\u6392\u6C34\u3002
+    \u9AD8\u5927\u6868\u5F62\u53F6\u6491\u5F00\uFF0C\u6A59\u8272\u82B1\u74E3\u4ECE\u821F\u5F62\u82DE\u7247\u4E2D\u5347\u8D77\u3002"
+  materials: "\u6A59\u8272\u82B1\u5E8F"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 1.58 \u7C73 \xB7 \u51A0\u5E45 1.32 \xD7 1.34
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P09_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 4865493317355701005, guid: 2e35edcfcd067b148a7f42ab1363a488, type: 3}
+  stages:
+  - {fileID: 4865493317355701005, guid: 2e35edcfcd067b148a7f42ab1363a488, type: 3}
+  - {fileID: 6415380326650537797, guid: 4c0bcda664d27fd44856e559919c5f41, type: 3}
+  - {fileID: 2472888091717676919, guid: c654414a6c4ddea4e9af77f827a2c6ce, type: 3}
+  thumbnail: {fileID: 2800000, guid: 55df1cb33f3a99649aac99e5acf9b164, type: 3}
+  botany:
+    latin: Strelitzia reginae
+    form: "\u6A59\u8272\u82B1\u5E8F"
+    lightLabel: "\u9AD8\u5149\u7167"
+    habit: "\u559C\u660E\u4EAE\u9633\u5149\u3001\u6E29\u6696\u73AF\u5883\u548C\u826F\u597D\u6392\u6C34\u3002"
+    change: "\u9AD8\u5927\u6868\u5F62\u53F6\u6491\u5F00\uFF0C\u6A59\u8272\u82B1\u74E3\u4ECE\u821F\u5F62\u82DE\u7247\u4E2D\u5347\u8D77\u3002"
+    days: 3
+    potScale: 0.95
+    planterGlaze: {fileID: 0}
+    adultViews:
+    - {fileID: 2800000, guid: 55df1cb33f3a99649aac99e5acf9b164, type: 3}
+    - {fileID: 2800000, guid: 98fd7a19b5669b149bffeef697f5d47e, type: 3}
+    - {fileID: 2800000, guid: 754d0ade8d8276742bdea785c16a896f, type: 3}
+  fusion: 0
+  footprint: {x: 1.3208897, y: 1.3403087}
+  height: 1.5841656
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.66, y: 1}

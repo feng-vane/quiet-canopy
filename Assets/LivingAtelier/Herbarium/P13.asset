@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P13
+  m_EditorClassIdentifier: 
+  id: P13
+  title: "\u9EC4\u91D1\u666F\u5929"
+  description: "\u559C\u660E\u4EAE\u5149\u7167\u548C\u6392\u6C34\u826F\u597D\u7684\u4ECB\u8D28\uFF0C\u8089\u8D28\u53F6\u80FD\u50A8\u6C34\u3002
+    \u5E7C\u682A\u6D45\u7EFF\uFF1B\u6210\u682A\u5206\u679D\u5F62\u6210\u591A\u5934\u83B2\u5EA7\uFF0C\u53F6\u5C16\u8F6C\u4E3A\u6696\u91D1\u8272\u3002"
+  materials: "\u91D1\u8272\u8089\u8D28\u53F6"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 0.29 \u7C73 \xB7 \u51A0\u5E45 0.65 \xD7 0.66
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P13_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 6363784779216191515, guid: b0d456200ec711c428a0f171cc1d08c4, type: 3}
+  stages:
+  - {fileID: 6363784779216191515, guid: b0d456200ec711c428a0f171cc1d08c4, type: 3}
+  - {fileID: 3012446727500903925, guid: a2ca95dd3f589f148a3c3c9595895a2e, type: 3}
+  - {fileID: 451331895226689533, guid: da5434202ed8dee4d848c0ae73b65c95, type: 3}
+  thumbnail: {fileID: 2800000, guid: 3df86035473a2214fac1264523887ab2, type: 3}
+  botany:
+    latin: Sedum adolphi
+    form: "\u91D1\u8272\u8089\u8D28\u53F6"
+    lightLabel: "\u5411\u9633\u5C11\u6C34"
+    habit: "\u559C\u660E\u4EAE\u5149\u7167\u548C\u6392\u6C34\u826F\u597D\u7684\u4ECB\u8D28\uFF0C\u8089\u8D28\u53F6\u80FD\u50A8\u6C34\u3002"
+    change: "\u5E7C\u682A\u6D45\u7EFF\uFF1B\u6210\u682A\u5206\u679D\u5F62\u6210\u591A\u5934\u83B2\u5EA7\uFF0C\u53F6\u5C16\u8F6C\u4E3A\u6696\u91D1\u8272\u3002"
+    days: 1
+    potScale: 0.43
+    planterGlaze: {fileID: 0}
+    adultViews:
+    - {fileID: 2800000, guid: 3df86035473a2214fac1264523887ab2, type: 3}
+    - {fileID: 2800000, guid: 144c02d3f39181e48ae1bbed95a1bbc6, type: 3}
+    - {fileID: 2800000, guid: ecffa6d855155204a9f4111de7149107, type: 3}
+  fusion: 0
+  footprint: {x: 0.6523906, y: 0.6586824}
+  height: 0.29020065
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.65, y: 1}

@@ -1,0 +1,181 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cb01ce1ec2fc1b4488fe8f2cd3fa849, type: 3}
+  m_Name: SpatialPlan
+  m_EditorClassIdentifier: 
+  rooms:
+  - title: "\u4F1A\u5BA2\u6BD4\u4F8B"
+    lesson: "\u6C99\u53D1\u9762\u5411\u8336\u51E0\u3002\u628A\u706F\u548C\u690D\u7269\u653E\u5728\u5EA7\u9762\u4E24\u4FA7\uFF0C\u4E3A\u8D77\u8EAB\u548C\u7ED5\u884C\u7559\u51FA\u7A7A\u95F4\u3002"
+    floor:
+      serializedVersion: 2
+      x: -8.74
+      y: -6.66
+      width: 6.0299997
+      height: 6.69
+    doorway: {x: -2.54, y: 0, z: -3.4}
+    entry: {x: -3.25, y: 0, z: -3.4}
+  - title: "\u7A97\u8FB9\u5DE5\u4F5C"
+    lesson: "\u684C\u8FB9\u91C7\u5149\u3001\u5EA7\u6905\u671D\u5411\u548C\u6536\u7EB3\u8DDD\u79BB\u5171\u540C\u51B3\u5B9A\u5DE5\u4F5C\u4F4D\u662F\u5426\u597D\u7528\u3002"
+    floor:
+      serializedVersion: 2
+      x: -8.74
+      y: 0.42
+      width: 6.0299997
+      height: 6.21
+    doorway: {x: -2.54, y: 0, z: 3.45}
+    entry: {x: -3.23, y: 0, z: 3.45}
+  - title: "\u4EB2\u81EA\u7136\u4F11\u95F2"
+    lesson: "\u7528\u767E\u53F6\u9694\u65AD\u5212\u5206\u89C6\u7EBF\uFF0C\u628A\u4E66\u67B6\u3001\u5EA7\u6905\u548C\u9644\u5C5E\u690D\u7269\u7EC4\u7EC7\u6210\u4E24\u4E2A\u5C42\u6B21\u3002"
+    floor:
+      serializedVersion: 2
+      x: 2.76
+      y: -6.63
+      width: 5.9699993
+      height: 13.26
+    doorway: {x: 2.57, y: 0, z: -3.15}
+    entry: {x: 3.26, y: 0, z: -3.15}
+  slots:
+  - id: L-sofa
+    itemId: F07
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -6.6, y: 0, z: -4.75}
+    yaw: 0
+    magnet: 1.2479999
+    tolerance: 0.48
+    angle: 20
+  - id: L-table
+    itemId: F02
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -6.55, y: 0, z: -2.8}
+    yaw: 0
+    magnet: 0.83199996
+    tolerance: 0.32
+    angle: 20
+  - id: L-light
+    itemId: F05
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -8.02, y: 0, z: -2.32}
+    yaw: 0
+    magnet: 0.78000003
+    tolerance: 0.3
+    angle: 35
+  - id: L-leaf
+    itemId: P02
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -4.14, y: 0, z: -2.38}
+    yaw: 0
+    magnet: 0.936
+    tolerance: 0.36
+    angle: 35
+  - id: S-desk
+    itemId: F09
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -7.15, y: 0, z: 4.18}
+    yaw: 90
+    magnet: 1.04
+    tolerance: 0.4
+    angle: 20
+  - id: S-chair
+    itemId: F10
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -5.9, y: 0, z: 4.2}
+    yaw: 270
+    magnet: 0.75399995
+    tolerance: 0.29
+    angle: 20
+  - id: S-shelf
+    itemId: F11
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -4.28, y: 0, z: 5.94}
+    yaw: 0
+    magnet: 0.988
+    tolerance: 0.38
+    angle: 20
+  - id: S-leaf
+    itemId: P04
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -7.7, y: 0, z: 1.68}
+    yaw: 15
+    magnet: 0.96199995
+    tolerance: 0.37
+    angle: 32
+  - id: B-screen
+    itemId: F04
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 5.45, y: 0, z: 0.42}
+    yaw: 0
+    magnet: 1.066
+    tolerance: 0.41
+    angle: 20
+  - id: B-shelf
+    itemId: H01
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 7.68, y: 0, z: 3.9}
+    yaw: 90
+    magnet: 1.0139999
+    tolerance: 0.39
+    angle: 20
+  - id: B-seat
+    itemId: F01
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 4.65, y: 0, z: 3.18}
+    yaw: 165
+    magnet: 0.83199996
+    tolerance: 0.32
+    angle: 20
+  - id: B-reed
+    itemId: P01
+    parentSlot: B-screen
+    room: 2
+    socket: 0
+    position: {x: 4.85, y: 0.33, z: 0.505}
+    yaw: 0
+    magnet: 0.936
+    tolerance: 0.36
+    angle: 35
+  freeFloor:
+    serializedVersion: 2
+    x: 13.4
+    y: -23.68
+    width: 11.23
+    height: 13.360001
+  gallery:
+    serializedVersion: 2
+    x: -13
+    y: -27.6
+    width: 26
+    height: 20.6
+  freeEntry: {x: 14.9, y: 0, z: -16.4}
+  freeDoor: {x: 13, y: 0, z: -16.4}
+  arrival: {x: -0.08, y: 0.035, z: -26.38}

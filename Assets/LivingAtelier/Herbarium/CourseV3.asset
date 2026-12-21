@@ -1,0 +1,640 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cb01ce1ec2fc1b4488fe8f2cd3fa849, type: 3}
+  m_Name: CourseV3
+  m_EditorClassIdentifier: 
+  rooms:
+  - title: "\u4F1A\u5BA2\u6BD4\u4F8B"
+    lesson: "\u524D\u540E\u5899\u67B6\u5DF2\u7ECF\u88C5\u597D\u3002\u7D2B\u7F57\u5170\u6446\u5728\u6C99\u53D1\u540E\u67B6\uFF0C\u85B0\u8863\u8349\u6446\u5728\u7535\u89C6\u53F3\u67B6\u3002"
+    floor:
+      serializedVersion: 2
+      x: -8.74
+      y: -6.66
+      width: 6.0299997
+      height: 6.69
+    doorway: {x: -2.54, y: 0, z: -3.4}
+    entry: {x: -3.25, y: 0, z: -3.4}
+  - title: "\u7A97\u8FB9\u5DE5\u4F5C"
+    lesson: "\u684C\u8FB9\u91C7\u5149\u3001\u5EA7\u6905\u671D\u5411\u548C\u6536\u7EB3\u8DDD\u79BB\u5171\u540C\u51B3\u5B9A\u5DE5\u4F5C\u4F4D\u662F\u5426\u597D\u7528\u3002"
+    floor:
+      serializedVersion: 2
+      x: -8.74
+      y: 0.42
+      width: 6.0299997
+      height: 6.21
+    doorway: {x: -2.54, y: 0, z: 3.45}
+    entry: {x: -3.23, y: 0, z: 3.45}
+  - title: "\u4EB2\u5B50\u4E92\u52A8"
+    lesson: "\u94C1\u7EBF\u83B2\u5C4F\u98CE\u6CBF\u7A97\u8FB9\u56F4\u5408\u6D3B\u52A8\u684C\u3002\u684C\u8FB9\u7559\u51FA\u62C9\u6905\u548C\u901A\u884C\u7684\u4F4D\u7F6E\u3002"
+    floor:
+      serializedVersion: 2
+      x: 2.76
+      y: -6.63
+      width: 5.9699993
+      height: 13.26
+    doorway: {x: 2.57, y: 0, z: -3.15}
+    entry: {x: 3.26, y: 0, z: -3.15}
+  slots:
+  - id: L-sofa
+    itemId: F07
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -6.6, y: 0, z: -4.75}
+    yaw: 0
+    magnet: 1.2479999
+    tolerance: 0.48
+    angle: 20
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: L-light
+    itemId: F05
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -8.02, y: 0, z: -2.32}
+    yaw: 0
+    magnet: 0.78000003
+    tolerance: 0.3
+    angle: 35
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: L-leaf
+    itemId: P02
+    parentSlot: room-living-wall
+    room: 0
+    socket: 0
+    position: {x: -5.4, y: 1.2700001, z: -6.6220007}
+    yaw: 0
+    magnet: 0.35
+    tolerance: 0.16
+    angle: 180
+    plantStage: 2
+    wallId: 
+    onSupport: 1
+    portable: 1
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-tea
+    itemId: X03
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -6.6, y: 0, z: -3.36}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0.72
+    coverSize: {x: 0, y: 0}
+  - id: room-living-rug
+    itemId: A05
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -6.6, y: 0, z: -3.93}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 1
+    displayAge: 0
+    coverSize: {x: 3.94, y: 3.32}
+  - id: room-tv
+    itemId: F14
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -6.6, y: 1.36, z: 0.13199998}
+    yaw: 180
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: living-north
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-living-wall
+    itemId: A01
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -5.1, y: 1.24, z: -6.8420005}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: living-south
+    onSupport: 0
+    portable: 0
+    installed: 1
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-tv-shelf
+    itemId: A01
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -4.1, y: 1.06, z: 0.13199998}
+    yaw: 180
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: living-north
+    onSupport: 0
+    portable: 0
+    installed: 1
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-living-cabinet
+    itemId: F12
+    parentSlot: 
+    room: 0
+    socket: 0
+    position: {x: -6.99, y: 0, z: -6.43}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-tv-flower
+    itemId: P12
+    parentSlot: room-tv-shelf
+    room: 0
+    socket: 0
+    position: {x: -3.87, y: 1.09, z: -0.108000025}
+    yaw: 195
+    magnet: 0.35
+    tolerance: 0.16
+    angle: 180
+    plantStage: 2
+    wallId: 
+    onSupport: 1
+    portable: 1
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: S-desk
+    itemId: F09
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -7.15, y: 0, z: 4.18}
+    yaw: 90
+    magnet: 1.04
+    tolerance: 0.4
+    angle: 20
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: S-chair
+    itemId: F10
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -5.9, y: 0, z: 4.2}
+    yaw: 270
+    magnet: 0.75399995
+    tolerance: 0.29
+    angle: 20
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: S-shelf
+    itemId: F11
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -4.28, y: 0, z: 6.37}
+    yaw: 180
+    magnet: 0.988
+    tolerance: 0.38
+    angle: 20
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: S-leaf
+    itemId: P04
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -7.7, y: 0, z: 1.68}
+    yaw: 15
+    magnet: 0.96199995
+    tolerance: 0.37
+    angle: 32
+    plantStage: 2
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-lamp
+    itemId: X02
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -6.4, y: 0, z: 5.29}
+    yaw: 92
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0.98
+    coverSize: {x: 0, y: 0}
+  - id: room-study-seat
+    itemId: F01
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -5.66, y: 0, z: 1.57}
+    yaw: 336
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-study-side
+    itemId: F02
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -4.4, y: 0, z: 1.59}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-study-wall
+    itemId: A01
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -5.62, y: 1.56, z: 0.308}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: study-south
+    onSupport: 0
+    portable: 1
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-study-rug
+    itemId: A05
+    parentSlot: 
+    room: 1
+    socket: 0
+    position: {x: -5.01, y: 0, z: 1.71}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 2.42, y: 1.58}
+  - id: room-study-plant
+    itemId: P03
+    parentSlot: room-study-wall
+    room: 1
+    socket: 0
+    position: {x: -5.92, y: 1.59, z: 0.583}
+    yaw: 105
+    magnet: 0.35
+    tolerance: 0.16
+    angle: 180
+    plantStage: 2
+    wallId: 
+    onSupport: 1
+    portable: 1
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: B-screen
+    itemId: F04
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 7.92, y: 0, z: 3.1}
+    yaw: 90
+    magnet: 1.066
+    tolerance: 0.41
+    angle: 20
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: B-shelf
+    itemId: H01
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 5.86, y: 0, z: 6.37}
+    yaw: 180
+    magnet: 1.0139999
+    tolerance: 0.39
+    angle: 20
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: B-seat
+    itemId: F01
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 4.65, y: 0, z: 3.18}
+    yaw: 165
+    magnet: 0.83199996
+    tolerance: 0.32
+    angle: 20
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: B-reed
+    itemId: P01
+    parentSlot: B-screen
+    room: 2
+    socket: 0
+    position: {x: 8.005, y: 0.33, z: 3.6999998}
+    yaw: 90
+    magnet: 0.936
+    tolerance: 0.36
+    angle: 35
+    plantStage: 2
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-screen
+    itemId: X01
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 7.96, y: 0, z: -2.45}
+    yaw: 88
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0.9
+    coverSize: {x: 0, y: 0}
+  - id: room-family-table
+    itemId: F08
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 5.84, y: 0, z: -2.29}
+    yaw: 90
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-family-chair-1
+    itemId: F10
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 5.84, y: 0, z: -3.67}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-family-chair-2
+    itemId: F10
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 5.84, y: 0, z: -0.9}
+    yaw: 180
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-basin
+    itemId: X04
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 7.01, y: 0, z: -6.13}
+    yaw: 180
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0.78
+    coverSize: {x: 0, y: 0}
+  - id: room-sideboard
+    itemId: F12
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 4.94, y: 0, z: -6.37}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-story-table
+    itemId: F02
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 3.62, y: 0, z: 3.2}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-story-lamp
+    itemId: F05
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 4.04, y: 0, z: 4.22}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-family-rug
+    itemId: A05
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 5.84, y: 0, z: -2.29}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 2.18, y: 4.22}
+  - id: room-story-rug
+    itemId: A05
+    parentSlot: 
+    room: 2
+    socket: 0
+    position: {x: 5.65, y: 0, z: 2.3}
+    yaw: 0
+    magnet: 0.79
+    tolerance: 0.34
+    angle: 22
+    plantStage: 0
+    wallId: 
+    onSupport: 0
+    portable: 0
+    installed: 0
+    displayAge: 0
+    coverSize: {x: 4.95, y: 4.15}
+  freeFloor:
+    serializedVersion: 2
+    x: 13.4
+    y: -23.68
+    width: 11.23
+    height: 13.360001
+  gallery:
+    serializedVersion: 2
+    x: -13
+    y: -27.6
+    width: 26
+    height: 20.6
+  surfaces: {fileID: 11400000, guid: 1525ca57c82f44448b980b8ce9dbb3ac, type: 2}
+  freeEntry: {x: 14.9, y: 0, z: -16.4}
+  freeDoor: {x: 13, y: 0, z: -16.4}
+  arrival: {x: -0.08, y: 0.035, z: -26.38}

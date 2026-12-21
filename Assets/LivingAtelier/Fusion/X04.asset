@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: X04
+  m_EditorClassIdentifier: 
+  id: X04
+  title: "\u6E7F\u5CB8\u76E5\u6D17\u53F0"
+  description: "\u5EAD\u9662\u5165\u53E3\u53EF\u5728\u6B64\u6D17\u624B\u3002\u77F3\u53F0\u53F3\u4FA7\u662F\u72EC\u7ACB\u6E7F\u6DA6\u6839\u69FD\uFF0C\u94C1\u7EBF\u8568\u5728\u69FD\u8FB9\u5C55\u5F00\uFF0C\u5DE6\u4FA7\u76C6\u8154\u3001\u9F99\u5934\u4E0E\u6392\u6C34\u53E3\u7559\u7ED9\u6D17\u624B\u3002"
+  materials: "\u77F3\u8D28\u76C6\u53F0\u3001\u80E1\u6843\u6728\u3001\u9EC4\u94DC\u9F99\u5934"
+  dimensions: "\u6210\u719F\u9884\u7559\u30001.48 \xD7 0.76 \u7C73"
+  placementRule: "\u843D\u5730\u9648\u5217\uFF0C\u7ED9\u6210\u719F\u679D\u53F6\u548C\u4E3B\u901A\u9053\u7559\u51FA\u51C0\u7A7A\u3002"
+  sourceRecord: "\u672C\u5DE5\u7A0B\u5B9A\u5236 \xB7 SourceArt/Fusion/FusionWashstand.blend"
+  wing: 2
+  prefab: {fileID: 6790840202700108134, guid: e189c41f86737de438371e426dddd871, type: 3}
+  stages: []
+  thumbnail: {fileID: 0}
+  botany:
+    latin: 
+    form: "\u6E7F\u8FB9\u5206\u8616"
+    lightLabel: 
+    habit: 
+    change: "\u4FA7\u69FD\u5185\u9732\u51FA\u5C0F\u82BD \u2192 \u6DF1\u8272\u7EC6\u8F74\u5206\u679D\u3001\u5C0F\u7FBD\u7247\u9010\u4E2A\u51FA\u73B0
+      \u2192 \u6E7F\u8FB9\u5F62\u6210\u62AB\u5782\u8568\u4E1B\uFF0C\u6D17\u624B\u76C6\u4FDD\u6301\u655E\u5F00\u3002"
+    days: 1
+    potScale: 0.53
+    adultViews: []
+  fusion: 4
+  footprint: {x: 1.48, y: 0.76}
+  height: 1.24
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0, y: 0}

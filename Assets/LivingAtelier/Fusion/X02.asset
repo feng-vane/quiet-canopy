@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: X02
+  m_EditorClassIdentifier: 
+  id: X02
+  title: "\u73AF\u5EAD\u94F6\u674F\u706F"
+  description: "\u6CBF\u7528\u73AF\u5EAD\u706F\u7684\u53CC\u4FA7\u706F\u67B6\u548C\u539F\u706F\u7F69\u3002\u77EE\u77F3\u76C6\u6536\u4F4F\u94F6\u674F\u6839\u533A\uFF0C\u5C0F\u6811\u5728\u706F\u4E0B\u8212\u679D\uFF0C\u706F\u8FD8\u80FD\u7167\u4EAE\u9644\u8FD1\u7684\u4F7F\u7528\u9762\u3002"
+  materials: "\u6D45\u77F3\u76C6\u3001\u91D1\u5C5E\u53CC\u4FA7\u67B6\u3001\u539F\u73AF\u5EAD\u706F\u7F69"
+  dimensions: "\u6210\u719F\u9884\u7559\u30000.91 \xD7 0.58 \u7C73"
+  placementRule: "\u843D\u5730\u9648\u5217\uFF0C\u7ED9\u6210\u719F\u679D\u53F6\u548C\u4E3B\u901A\u9053\u7559\u51FA\u51C0\u7A7A\u3002"
+  sourceRecord: "\u672C\u5DE5\u7A0B\u5B9A\u5236 \xB7 SourceArt/Fusion/FusionLamp.blend"
+  wing: 2
+  prefab: {fileID: 3455228087679043613, guid: c181567a1dceab549887b58ddbc3907e, type: 3}
+  stages: []
+  thumbnail: {fileID: 0}
+  botany:
+    latin: 
+    form: "\u94F6\u674F\u79CB\u8272"
+    lightLabel: 
+    habit: 
+    change: "\u6D45\u76C6\u4E2D\u840C\u82BD \u2192 \u6728\u8D28\u679D\u6748\u9010\u5C42\u4F38\u957F\u3001\u6247\u53F6\u8212\u5C55
+      \u2192 \u79CB\u8272\u7531\u9752\u7EFF\u8F6C\u4E3A\u91D1\u9EC4\uFF0C\u6811\u51A0\u7559\u5728\u706F\u7F69\u4E0B\u65B9\u3002"
+    days: 1
+    potScale: 0.53
+    adultViews: []
+  fusion: 2
+  footprint: {x: 0.91, y: 0.58}
+  height: 1.665
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0, y: 0}

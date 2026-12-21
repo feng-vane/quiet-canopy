@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P07
+  m_EditorClassIdentifier: 
+  id: P07
+  title: "\u767D\u9E64\u828B"
+  description: "\u62F1\u5F62\u9614\u53F6\u4E4B\u95F4\u4F38\u51FA\u6D45\u8272\u4F5B\u7130\u82DE\uFF0C\u5728\u7EFF\u53F6\u95F4\u5F62\u6210\u660E\u5EA6\u53D8\u5316\u3002"
+  materials: "\u62AB\u9488\u5F62\u53F6\u3001\u767D\u8272\u82B1\u82DE"
+  dimensions: "\u5BBD 1.18 \xD7 \u6DF1 1.02 \xD7 \u9AD8 0.85 \u7C73"
+  placementRule: "\u72EC\u7ACB\u82B1\u5668\u6216\u7A7A\u79CD\u690D\u69FD\uFF1B\u8BAD\u7EC3\u65F6\u987B\u5339\u914D\u6307\u5B9A\u865A\u5F71\u3002"
+  sourceRecord: "AI \u8F85\u52A9\u7A0B\u5E8F\u5EFA\u6A21 \xB7 SourceArt/P07_0.blend"
+  wing: 1
+  prefab: {fileID: 3012067977652701630, guid: 7680ada40cf5b6944aaaaea7d28ac29e, type: 3}
+  stages:
+  - {fileID: 3012067977652701630, guid: 7680ada40cf5b6944aaaaea7d28ac29e, type: 3}
+  - {fileID: 2816418982173156564, guid: 70c241a5ff4e1b24ba82cf9fc859daad, type: 3}
+  - {fileID: 2974509351105886905, guid: 2ea84b6671389a045b98ed71340be6de, type: 3}
+  thumbnail: {fileID: 2800000, guid: 2b1dc931644bb5348a194f4faa16af01, type: 3}
+  footprint: {x: 1.1757329, y: 1.0217496}
+  height: 0.8452344
+  sockets: []
+  preferredLight: {x: 0.25, y: 0.65}

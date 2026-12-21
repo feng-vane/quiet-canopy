@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P03
+  m_EditorClassIdentifier: 
+  id: P03
+  title: "\u94F6\u8FB9\u540A\u5170"
+  description: "\u9002\u5408\u660E\u4EAE\u6563\u5C04\u5149\u3002\u8D70\u830E\u672B\u7AEF\u80FD\u957F\u51FA\u5C0F\u690D\u682A\u3002
+    \u7EC6\u53F6\u5411\u5916\u62F1\u5782\uFF0C\u957F\u8D70\u830E\u672B\u7AEF\u5F62\u6210\u72EC\u7ACB\u7684\u5C0F\u83B2\u5EA7\u3002"
+  materials: "\u5782\u6302\u8D70\u830E"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 0.33 \u7C73 \xB7 \u51A0\u5E45 1.20 \xD7 1.04
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P03_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 5471809251296345765, guid: ecf6bd3b7b84893469bb1a3d53f7683b, type: 3}
+  stages:
+  - {fileID: 5471809251296345765, guid: ecf6bd3b7b84893469bb1a3d53f7683b, type: 3}
+  - {fileID: 322547256649159897, guid: 57266489b54e28945969e1c283777102, type: 3}
+  - {fileID: 7043758168203341360, guid: d15c58e38d531cd488c28ce3048e11d7, type: 3}
+  thumbnail: {fileID: 2800000, guid: 5e41f559348266d44ba96b2f5203223a, type: 3}
+  botany:
+    latin: Chlorophytum comosum
+    form: "\u5782\u6302\u8D70\u830E"
+    lightLabel: "\u660E\u4EAE\u534A\u9634"
+    habit: "\u9002\u5408\u660E\u4EAE\u6563\u5C04\u5149\u3002\u8D70\u830E\u672B\u7AEF\u80FD\u957F\u51FA\u5C0F\u690D\u682A\u3002"
+    change: "\u7EC6\u53F6\u5411\u5916\u62F1\u5782\uFF0C\u957F\u8D70\u830E\u672B\u7AEF\u5F62\u6210\u72EC\u7ACB\u7684\u5C0F\u83B2\u5EA7\u3002"
+    days: 2
+    potScale: 0.62
+    planterGlaze: {fileID: 2100000, guid: 1735990f7e747624ca16393249a29600, type: 2}
+    adultViews:
+    - {fileID: 2800000, guid: 5e41f559348266d44ba96b2f5203223a, type: 3}
+    - {fileID: 2800000, guid: 307d33bea64692447a0d0f884b268875, type: 3}
+    - {fileID: 2800000, guid: eb427ea62f73e764fb93514de5fe866e, type: 3}
+  fusion: 0
+  footprint: {x: 1.2012274, y: 1.0409911}
+  height: 0.3349214
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.3, y: 0.82}

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P06
+  m_EditorClassIdentifier: 
+  id: P06
+  title: "\u91D1\u8FB9\u864E\u5C3E\u5170"
+  description: "\u53EF\u9002\u5E94\u534A\u9634\uFF0C\u5B9C\u7528\u6392\u6C34\u597D\u7684\u4ECB\u8D28\uFF0C\u5E72\u540E\u518D\u6D47\u3002
+    \u77ED\u5251\u53F6\u62BD\u9AD8\u6210\u6247\uFF0C\u6210\u53F6\u8FB9\u7F18\u51FA\u73B0\u5BF9\u6BD4\u9C9C\u660E\u7684\u91D1\u8FB9\u3002"
+  materials: "\u76F4\u7ACB\u5251\u53F6"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 0.89 \u7C73 \xB7 \u51A0\u5E45 0.49 \xD7 0.49
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P06_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 2062868678471173697, guid: 3325e7b769c140a4aa43224ddaf7f912, type: 3}
+  stages:
+  - {fileID: 2062868678471173697, guid: 3325e7b769c140a4aa43224ddaf7f912, type: 3}
+  - {fileID: 3231482266410182548, guid: 36f1db7a4e692de479b30804eaad225b, type: 3}
+  - {fileID: 7045076991000846370, guid: 4ac2414a4e7ad9245a4ee12e69879cc1, type: 3}
+  thumbnail: {fileID: 2800000, guid: 926324dbc27a8234e812d4dc4ab69166, type: 3}
+  botany:
+    latin: Dracaena trifasciata
+    form: "\u76F4\u7ACB\u5251\u53F6"
+    lightLabel: "\u8010\u534A\u9634"
+    habit: "\u53EF\u9002\u5E94\u534A\u9634\uFF0C\u5B9C\u7528\u6392\u6C34\u597D\u7684\u4ECB\u8D28\uFF0C\u5E72\u540E\u518D\u6D47\u3002"
+    change: "\u77ED\u5251\u53F6\u62BD\u9AD8\u6210\u6247\uFF0C\u6210\u53F6\u8FB9\u7F18\u51FA\u73B0\u5BF9\u6BD4\u9C9C\u660E\u7684\u91D1\u8FB9\u3002"
+    days: 2
+    potScale: 0.6
+    planterGlaze: {fileID: 0}
+    adultViews:
+    - {fileID: 2800000, guid: 926324dbc27a8234e812d4dc4ab69166, type: 3}
+    - {fileID: 2800000, guid: 59a3597f02ac57e48bb42c0cc8a2cdf7, type: 3}
+    - {fileID: 2800000, guid: 3ae11313575affc4083e8b364ef8e147, type: 3}
+  fusion: 0
+  footprint: {x: 0.492, y: 0.492}
+  height: 0.88754547
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.24, y: 0.9}

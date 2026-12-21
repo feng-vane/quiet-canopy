@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P02
+  m_EditorClassIdentifier: 
+  id: P02
+  title: "\u975E\u6D32\u7D2B\u7F57\u5170"
+  description: "\u559C\u6B22\u660E\u4EAE\u7684\u6563\u5C04\u5149\u548C\u758F\u677E\u4ECB\u8D28\uFF0C\u6C34\u4ECE\u6839\u65C1\u6D47\u5165\u3002
+    \u7ED2\u53F6\u5148\u5F62\u6210\u83B2\u5EA7\uFF0C\u968F\u540E\u51FA\u73B0\u82B1\u82DE\uFF0C\u6210\u719F\u65F6\u5F00\u51FA\u7D2B\u8272\u82B1\u7C07\u3002"
+  materials: "\u4F4E\u77EE\u82B1\u5EA7"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 0.20 \u7C73 \xB7 \u51A0\u5E45 0.54 \xD7 0.55
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P02_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 5928554564078575697, guid: 314bfbb20299ac3479307e458bf1e43b, type: 3}
+  stages:
+  - {fileID: 5928554564078575697, guid: 314bfbb20299ac3479307e458bf1e43b, type: 3}
+  - {fileID: 9145201575700939165, guid: 77dd0dc6205013a48aa76fb03a930f69, type: 3}
+  - {fileID: 6826263547563426553, guid: 2de552ce7117ef24c87a72af07d2c0fe, type: 3}
+  thumbnail: {fileID: 2800000, guid: 8d764f511dfaa1949b844b0b2fa1383e, type: 3}
+  botany:
+    latin: Streptocarpus ionanthus
+    form: "\u4F4E\u77EE\u82B1\u5EA7"
+    lightLabel: "\u6563\u5C04\u5149"
+    habit: "\u559C\u6B22\u660E\u4EAE\u7684\u6563\u5C04\u5149\u548C\u758F\u677E\u4ECB\u8D28\uFF0C\u6C34\u4ECE\u6839\u65C1\u6D47\u5165\u3002"
+    change: "\u7ED2\u53F6\u5148\u5F62\u6210\u83B2\u5EA7\uFF0C\u968F\u540E\u51FA\u73B0\u82B1\u82DE\uFF0C\u6210\u719F\u65F6\u5F00\u51FA\u7D2B\u8272\u82B1\u7C07\u3002"
+    days: 1
+    potScale: 0.47
+    planterGlaze: {fileID: 0}
+    adultViews:
+    - {fileID: 2800000, guid: 8d764f511dfaa1949b844b0b2fa1383e, type: 3}
+    - {fileID: 2800000, guid: dc3a44b234c5e48459c9e2305c11f306, type: 3}
+    - {fileID: 2800000, guid: aa3893bafd32f8d44a12c20866746303, type: 3}
+  fusion: 0
+  footprint: {x: 0.5426885, y: 0.5466554}
+  height: 0.195367
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.35, y: 0.83}

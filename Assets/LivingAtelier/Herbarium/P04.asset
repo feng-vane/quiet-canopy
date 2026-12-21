@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P04
+  m_EditorClassIdentifier: 
+  id: P04
+  title: "\u9F9F\u80CC\u7AF9"
+  description: "\u70ED\u5E26\u6500\u7F18\u690D\u7269\uFF0C\u559C\u6B22\u6E29\u6696\u548C\u660E\u4EAE\u6563\u5C04\u5149\u3002
+    \u6574\u7F18\u7684\u5E7C\u53F6\u9010\u6E10\u8F6C\u4E3A\u5BBD\u5927\u88C2\u53F6\uFF0C\u53F6\u67C4\u5411\u5916\u5C55\u5F00\u3002"
+  materials: "\u6210\u719F\u88C2\u53F6"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 0.75 \u7C73 \xB7 \u51A0\u5E45 1.00 \xD7 1.03
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P04_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 4798622982244265773, guid: df81e4c9134ab6f43bef700bed857bc0, type: 3}
+  stages:
+  - {fileID: 4798622982244265773, guid: df81e4c9134ab6f43bef700bed857bc0, type: 3}
+  - {fileID: 2532202953253194257, guid: 1fbd475cf77b58e43b3fa1ca99ecdb0a, type: 3}
+  - {fileID: 4695598941118007971, guid: b376da45233fa964284f6e1e92802ffa, type: 3}
+  thumbnail: {fileID: 2800000, guid: 0c28cc65a1522044787091ad40f9abf3, type: 3}
+  botany:
+    latin: Monstera deliciosa
+    form: "\u6210\u719F\u88C2\u53F6"
+    lightLabel: "\u6563\u5C04\u5149"
+    habit: "\u70ED\u5E26\u6500\u7F18\u690D\u7269\uFF0C\u559C\u6B22\u6E29\u6696\u548C\u660E\u4EAE\u6563\u5C04\u5149\u3002"
+    change: "\u6574\u7F18\u7684\u5E7C\u53F6\u9010\u6E10\u8F6C\u4E3A\u5BBD\u5927\u88C2\u53F6\uFF0C\u53F6\u67C4\u5411\u5916\u5C55\u5F00\u3002"
+    days: 2
+    potScale: 0.84
+    planterGlaze: {fileID: 0}
+    adultViews:
+    - {fileID: 2800000, guid: 0c28cc65a1522044787091ad40f9abf3, type: 3}
+    - {fileID: 2800000, guid: 4230e517214a52d4098d90bc38822b3b, type: 3}
+    - {fileID: 2800000, guid: fe2f4effe40915d4ebd9cf82b2601b65, type: 3}
+  fusion: 0
+  footprint: {x: 1.0020587, y: 1.0306544}
+  height: 0.75191164
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.38, y: 0.9}

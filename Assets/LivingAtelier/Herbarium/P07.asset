@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: P07
+  m_EditorClassIdentifier: 
+  id: P07
+  title: "\u767D\u9E64\u828B"
+  description: "\u9002\u5408\u6E29\u6696\u3001\u660E\u4EAE\u7684\u95F4\u63A5\u5149\uFF0C\u6839\u533A\u4FDD\u6301\u5FAE\u6E7F\u3002
+    \u5E7C\u65F6\u53EA\u6709\u62AB\u9488\u53F6\uFF0C\u6210\u719F\u65F6\u767D\u8272\u4F5B\u7130\u82DE\u56F4\u4F4F\u6DE1\u9EC4\u8089\u7A57\u3002"
+  materials: "\u767D\u8272\u4F5B\u7130\u82DE"
+  dimensions: "\u6210\u5E74\u682A\u9AD8 0.92 \u7C73 \xB7 \u51A0\u5E45 0.76 \xD7 0.77
+    \u7C73"
+  placementRule: "\u57F9\u517B\u81F3\u6210\u5E74\u540E\u6536\u7EB3\u3002\u8BAD\u7EC3\u4F4D\u5339\u914D\u6210\u5E74\u8F6E\u5ED3\uFF0C\u81EA\u7531\u533A\u53EF\u843D\u5730\u6216\u79CD\u5728\u7A7A\u69FD\u3002"
+  sourceRecord: "Tools/make_v3_botany.py \xB7 SourceArt/V3P07_{0,1,2}.blend"
+  wing: 1
+  prefab: {fileID: 2664873364338084973, guid: b42d56c0c1dd0ae43bac1e2a1c10dc42, type: 3}
+  stages:
+  - {fileID: 2664873364338084973, guid: b42d56c0c1dd0ae43bac1e2a1c10dc42, type: 3}
+  - {fileID: 2687307116389143341, guid: feacb6eddecfa9e42b861e46fd96cadf, type: 3}
+  - {fileID: 1141993161868135861, guid: 3619093f6cade65459d3352b02002092, type: 3}
+  thumbnail: {fileID: 2800000, guid: 1a7408d8da432024c8123718523aad60, type: 3}
+  botany:
+    latin: Spathiphyllum
+    form: "\u767D\u8272\u4F5B\u7130\u82DE"
+    lightLabel: "\u534A\u9634\u559C\u6E7F"
+    habit: "\u9002\u5408\u6E29\u6696\u3001\u660E\u4EAE\u7684\u95F4\u63A5\u5149\uFF0C\u6839\u533A\u4FDD\u6301\u5FAE\u6E7F\u3002"
+    change: "\u5E7C\u65F6\u53EA\u6709\u62AB\u9488\u53F6\uFF0C\u6210\u719F\u65F6\u767D\u8272\u4F5B\u7130\u82DE\u56F4\u4F4F\u6DE1\u9EC4\u8089\u7A57\u3002"
+    days: 2
+    potScale: 0.71
+    planterGlaze: {fileID: 2100000, guid: 1735990f7e747624ca16393249a29600, type: 2}
+    adultViews:
+    - {fileID: 2800000, guid: 1a7408d8da432024c8123718523aad60, type: 3}
+    - {fileID: 2800000, guid: 45023a0cfa770974e964439122788005, type: 3}
+    - {fileID: 2800000, guid: 982861a2ec545ad438f4d12dd0ff543c, type: 3}
+  fusion: 0
+  footprint: {x: 0.7606666, y: 0.7713047}
+  height: 0.9175656
+  wallMounted: 0
+  floorCover: 0
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0.3, y: 0.74}
