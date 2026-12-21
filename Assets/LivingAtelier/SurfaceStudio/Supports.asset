@@ -1,0 +1,609 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee94186c7077344699776cbec5530e6, type: 3}
+  m_Name: Supports
+  m_EditorClassIdentifier: 
+  legacyPlan: {fileID: 11400000, guid: 0db64c07615b5754cbc3f649aee7e42f, type: 2}
+  rugProjection: {fileID: 2100000, guid: 867892f841afc134da54ffba1e464ed7, type: 2}
+  tops:
+  - item: F02
+    patches:
+    - y: 0.46600002
+      outline:
+      - {x: -0.476, y: -0}
+      - {x: -0.4737, y: -0.0467}
+      - {x: -0.4669, y: -0.0929}
+      - {x: -0.4555, y: -0.1382}
+      - {x: -0.4398, y: -0.1822}
+      - {x: -0.4198, y: -0.2244}
+      - {x: -0.3958, y: -0.2645}
+      - {x: -0.368, y: -0.302}
+      - {x: -0.3366, y: -0.3366}
+      - {x: -0.302, y: -0.368}
+      - {x: -0.2645, y: -0.3958}
+      - {x: -0.2244, y: -0.4198}
+      - {x: -0.1822, y: -0.4398}
+      - {x: -0.1382, y: -0.4555}
+      - {x: -0.0929, y: -0.4669}
+      - {x: -0.0467, y: -0.4737}
+      - {x: -0, y: -0.476}
+      - {x: 0.0467, y: -0.4737}
+      - {x: 0.0929, y: -0.4669}
+      - {x: 0.1382, y: -0.4555}
+      - {x: 0.1822, y: -0.4398}
+      - {x: 0.2244, y: -0.4198}
+      - {x: 0.2645, y: -0.3958}
+      - {x: 0.302, y: -0.368}
+      - {x: 0.3366, y: -0.3366}
+      - {x: 0.368, y: -0.302}
+      - {x: 0.3958, y: -0.2645}
+      - {x: 0.4198, y: -0.2244}
+      - {x: 0.4398, y: -0.1822}
+      - {x: 0.4555, y: -0.1382}
+      - {x: 0.4669, y: -0.0929}
+      - {x: 0.4737, y: -0.0467}
+      - {x: 0.476, y: -0}
+      - {x: 0.4737, y: 0.0467}
+      - {x: 0.4669, y: 0.0929}
+      - {x: 0.4555, y: 0.1382}
+      - {x: 0.4398, y: 0.1822}
+      - {x: 0.4198, y: 0.2244}
+      - {x: 0.3958, y: 0.2645}
+      - {x: 0.368, y: 0.302}
+      - {x: 0.3366, y: 0.3366}
+      - {x: 0.302, y: 0.368}
+      - {x: 0.2645, y: 0.3958}
+      - {x: 0.2244, y: 0.4198}
+      - {x: 0.1822, y: 0.4398}
+      - {x: 0.1382, y: 0.4555}
+      - {x: 0.0929, y: 0.4669}
+      - {x: 0.0467, y: 0.4737}
+      - {x: 0, y: 0.476}
+      - {x: -0.0467, y: 0.4737}
+      - {x: -0.0929, y: 0.4669}
+      - {x: -0.1382, y: 0.4555}
+      - {x: -0.1822, y: 0.4398}
+      - {x: -0.2244, y: 0.4198}
+      - {x: -0.2645, y: 0.3958}
+      - {x: -0.302, y: 0.368}
+      - {x: -0.3366, y: 0.3366}
+      - {x: -0.368, y: 0.302}
+      - {x: -0.3958, y: 0.2645}
+      - {x: -0.4198, y: 0.2244}
+      - {x: -0.4398, y: 0.1822}
+      - {x: -0.4555, y: 0.1382}
+      - {x: -0.4669, y: 0.0929}
+      - {x: -0.4737, y: 0.0467}
+    occupied: []
+    bounds:
+      serializedVersion: 2
+      x: -0.476
+      y: -0.476
+      width: 0.952
+      height: 0.952
+  - item: F08
+    patches:
+    - y: 0.7845
+      outline:
+      - {x: -0.949, y: -0.439}
+      - {x: 0.949, y: -0.439}
+      - {x: 0.949, y: 0.439}
+      - {x: -0.949, y: 0.439}
+    occupied: []
+    bounds:
+      serializedVersion: 2
+      x: -0.949
+      y: -0.439
+      width: 1.898
+      height: 0.878
+  - item: F09
+    patches:
+    - y: 0.77250004
+      outline:
+      - {x: -0.745, y: -0.34}
+      - {x: 0.745, y: -0.34}
+      - {x: 0.745, y: 0.34}
+      - {x: -0.745, y: 0.34}
+    occupied: []
+    bounds:
+      serializedVersion: 2
+      x: -0.745
+      y: -0.34
+      width: 1.49
+      height: 0.68
+  - item: F12
+    patches:
+    - y: 0.829
+      outline:
+      - {x: -0.757, y: -0.222}
+      - {x: 0.757, y: -0.222}
+      - {x: 0.757, y: 0.222}
+      - {x: -0.757, y: 0.222}
+    occupied: []
+    bounds:
+      serializedVersion: 2
+      x: -0.757
+      y: -0.222
+      width: 1.514
+      height: 0.444
+  - item: X03
+    patches:
+    - y: 0.45700002
+      outline:
+      - {x: -0.77, y: 0.425}
+      - {x: 0.74, y: 0.425}
+      - {x: 0.85, y: 0.405}
+      - {x: 0.9, y: 0.34}
+      - {x: 0.9, y: 0.046}
+      - {x: 0.69, y: 0.084}
+      - {x: 0.46, y: 0.005}
+      - {x: 0.24, y: -0.04}
+      - {x: 0.02, y: 0.008}
+      - {x: -0.21, y: 0.112}
+      - {x: -0.45, y: 0.16}
+      - {x: -0.69, y: 0.073}
+      - {x: -0.9, y: 0.021}
+      - {x: -0.9, y: 0.33}
+      - {x: -0.86, y: 0.398}
+    - y: 0.45699996
+      outline:
+      - {x: -0.69, y: -0.023}
+      - {x: -0.45, y: 0.05}
+      - {x: -0.21, y: 0.014}
+      - {x: 0.02, y: -0.062}
+      - {x: 0.24, y: -0.152}
+      - {x: 0.46, y: -0.085}
+      - {x: 0.69, y: 0.01}
+      - {x: 0.9, y: -0.006}
+      - {x: 0.9, y: -0.34}
+      - {x: 0.85, y: -0.397}
+      - {x: 0.76, y: -0.425}
+      - {x: -0.74, y: -0.425}
+      - {x: -0.85, y: -0.399}
+      - {x: -0.9, y: -0.32}
+      - {x: -0.9, y: -0.041}
+    occupied:
+    - {x: -0.53, y: 0.067, z: -0.235}
+    bounds:
+      serializedVersion: 2
+      x: -0.9
+      y: -0.425
+      width: 1.8
+      height: 0.85
+  - item: A01
+    patches:
+    - y: 0.030000048
+      outline:
+      - {x: -0.66, y: 0.424}
+      - {x: 0.235, y: 0.424}
+      - {x: 0.49, y: 0.164}
+      - {x: 0.72, y: 0.164}
+      - {x: 0.72, y: 0.016}
+      - {x: -0.72, y: 0.016}
+      - {x: -0.72, y: 0.37}
+    occupied: []
+    bounds:
+      serializedVersion: 2
+      x: -0.72
+      y: 0.016
+      width: 1.44
+      height: 0.408
+  walls:
+  - id: studio-south
+    room: -1
+    center: {x: 19.015, y: 1.98, z: -23.89}
+    normal: {x: 0, y: 0, z: 1}
+    width: 11.43
+    minY: 0
+    maxY: 3.96
+  - id: studio-north
+    room: -1
+    center: {x: 19.015, y: 1.98, z: -10.11}
+    normal: {x: 0, y: 0, z: -1}
+    width: 11.43
+    minY: 0
+    maxY: 3.96
+  - id: studio-west-south
+    room: -1
+    center: {x: 13.08, y: 2.06, z: -20.810001}
+    normal: {x: 1, y: 0, z: 0}
+    width: 5.9400005
+    minY: 0
+    maxY: 4.12
+  - id: living-east-south
+    room: 0
+    center: {x: -2.62, y: 1.375, z: -5.6800003}
+    normal: {x: -1, y: 0, z: 0}
+    width: 2.1599994
+    minY: 0
+    maxY: 2.75
+  - id: study-east-south
+    room: 1
+    center: {x: -2.62, y: 1.375, z: 1.29}
+    normal: {x: -1, y: 0, z: 0}
+    width: 1.94
+    minY: 0
+    maxY: 2.75
+  - id: family-west-south
+    room: 2
+    center: {x: 2.6499999, y: 1.45, z: -5.5600004}
+    normal: {x: 1, y: 0, z: 0}
+    width: 2.3399997
+    minY: 0
+    maxY: 2.9
+  - id: studio-west-north
+    room: -1
+    center: {x: 13.08, y: 2.06, z: -12.589999}
+    normal: {x: 1, y: 0, z: 0}
+    width: 4.74
+    minY: 0
+    maxY: 4.12
+  - id: living-east-north
+    room: 0
+    center: {x: -2.62, y: 1.375, z: -1.035}
+    normal: {x: -1, y: 0, z: 0}
+    width: 2.3300002
+    minY: 0
+    maxY: 2.75
+  - id: study-east-north
+    room: 1
+    center: {x: -2.62, y: 1.375, z: 5.6850004}
+    normal: {x: -1, y: 0, z: 0}
+    width: 2.0899997
+    minY: 0
+    maxY: 2.75
+  - id: family-west-north
+    room: 2
+    center: {x: 2.6499999, y: 1.45, z: 2.4099998}
+    normal: {x: 1, y: 0, z: 0}
+    width: 8.64
+    minY: 0
+    maxY: 2.9
+  - id: living-south
+    room: 0
+    center: {x: -5.7250004, y: 1.87, z: -6.8450003}
+    normal: {x: 0, y: 0, z: 1}
+    width: 6.23
+    minY: 0
+    maxY: 3.74
+  - id: living-north
+    room: 0
+    center: {x: -5.7250004, y: 1.39, z: 0.13499999}
+    normal: {x: 0, y: 0, z: -1}
+    width: 6.23
+    minY: 0
+    maxY: 2.78
+  - id: study-south
+    room: 1
+    center: {x: -5.7250004, y: 1.39, z: 0.305}
+    normal: {x: 0, y: 0, z: 1}
+    width: 6.23
+    minY: 0
+    maxY: 2.78
+  - id: study-north
+    room: 1
+    center: {x: -6.1225, y: 1.92, z: 6.82}
+    normal: {x: 0, y: 0, z: -1}
+    width: 5.4350004
+    minY: 0
+    maxY: 3.84
+  - id: family-south
+    room: 2
+    center: {x: 5.745, y: 1.87, z: -6.8450003}
+    normal: {x: 0, y: 0, z: 1}
+    width: 6.17
+    minY: 0
+    maxY: 3.74
+  - id: family-north
+    room: 2
+    center: {x: 5.865, y: 1.92, z: 6.82}
+    normal: {x: 0, y: 0, z: -1}
+    width: 5.9300003
+    minY: 0
+    maxY: 3.84
+  dressing:
+  - id: room-sofa
+    item: F07
+    slot: L-sofa
+    wall: 
+    room: 0
+    pos: {x: -6.6, y: 0, z: -4.75}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-tea
+    item: X03
+    slot: room-tea
+    wall: 
+    room: 0
+    pos: {x: -6.6, y: 0, z: -3.36}
+    yaw: 0
+    age: 0.72
+    coverSize: {x: 0, y: 0}
+  - id: room-living-rug
+    item: A05
+    slot: room-living-rug
+    wall: 
+    room: 0
+    pos: {x: -6.6, y: 0, z: -3.93}
+    yaw: 0
+    age: 0
+    coverSize: {x: 3.94, y: 3.32}
+  - id: room-tv
+    item: F14
+    slot: room-tv
+    wall: living-north
+    room: 0
+    pos: {x: -6.6, y: 1.36, z: 0.13199998}
+    yaw: 180
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-living-wall
+    item: A01
+    slot: room-living-wall
+    wall: living-south
+    room: 0
+    pos: {x: -5.1, y: 1.24, z: -6.8420005}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-tv-shelf
+    item: A01
+    slot: room-tv-shelf
+    wall: living-north
+    room: 0
+    pos: {x: -4.1, y: 1.06, z: 0.13199998}
+    yaw: 180
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-living-cabinet
+    item: F12
+    slot: room-living-cabinet
+    wall: 
+    room: 0
+    pos: {x: -6.99, y: 0, z: -6.43}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-desk
+    item: F09
+    slot: S-desk
+    wall: 
+    room: 1
+    pos: {x: -7.15, y: 0, z: 4.18}
+    yaw: 90
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-workchair
+    item: F10
+    slot: S-chair
+    wall: 
+    room: 1
+    pos: {x: -5.9, y: 0, z: 4.2}
+    yaw: 270
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-lamp
+    item: X02
+    slot: room-lamp
+    wall: 
+    room: 1
+    pos: {x: -6.4, y: 0, z: 5.29}
+    yaw: 92
+    age: 0.98
+    coverSize: {x: 0, y: 0}
+  - id: room-bookcase
+    item: F11
+    slot: S-shelf
+    wall: 
+    room: 1
+    pos: {x: -4.28, y: 0, z: 6.37}
+    yaw: 180
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-study-seat
+    item: F01
+    slot: room-study-seat
+    wall: 
+    room: 1
+    pos: {x: -5.66, y: 0, z: 1.57}
+    yaw: 336
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-study-side
+    item: F02
+    slot: room-study-side
+    wall: 
+    room: 1
+    pos: {x: -4.4, y: 0, z: 1.59}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-study-wall
+    item: A01
+    slot: room-study-wall
+    wall: study-south
+    room: 1
+    pos: {x: -5.62, y: 1.56, z: 0.308}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-study-rug
+    item: A05
+    slot: room-study-rug
+    wall: 
+    room: 1
+    pos: {x: -5.01, y: 0, z: 1.71}
+    yaw: 0
+    age: 0
+    coverSize: {x: 2.42, y: 1.58}
+  - id: room-screen
+    item: X01
+    slot: room-screen
+    wall: 
+    room: 2
+    pos: {x: 7.96, y: 0, z: -2.45}
+    yaw: 88
+    age: 0.9
+    coverSize: {x: 0, y: 0}
+  - id: room-family-table
+    item: F08
+    slot: room-family-table
+    wall: 
+    room: 2
+    pos: {x: 5.84, y: 0, z: -2.29}
+    yaw: 90
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-family-chair-1
+    item: F10
+    slot: room-family-chair-1
+    wall: 
+    room: 2
+    pos: {x: 5.84, y: 0, z: -3.67}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-family-chair-2
+    item: F10
+    slot: room-family-chair-2
+    wall: 
+    room: 2
+    pos: {x: 5.84, y: 0, z: -0.9}
+    yaw: 180
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-basin
+    item: X04
+    slot: room-basin
+    wall: 
+    room: 2
+    pos: {x: 7.01, y: 0, z: -6.13}
+    yaw: 180
+    age: 0.78
+    coverSize: {x: 0, y: 0}
+  - id: room-reading-seat
+    item: F01
+    slot: B-seat
+    wall: 
+    room: 2
+    pos: {x: 4.65, y: 0, z: 3.18}
+    yaw: 165
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-sideboard
+    item: F12
+    slot: room-sideboard
+    wall: 
+    room: 2
+    pos: {x: 4.94, y: 0, z: -6.37}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-story-table
+    item: F02
+    slot: room-story-table
+    wall: 
+    room: 2
+    pos: {x: 3.62, y: 0, z: 3.2}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-story-lamp
+    item: F05
+    slot: room-story-lamp
+    wall: 
+    room: 2
+    pos: {x: 4.04, y: 0, z: 4.22}
+    yaw: 0
+    age: 0
+    coverSize: {x: 0, y: 0}
+  - id: room-family-rug
+    item: A05
+    slot: room-family-rug
+    wall: 
+    room: 2
+    pos: {x: 5.84, y: 0, z: -2.29}
+    yaw: 0
+    age: 0
+    coverSize: {x: 2.18, y: 4.22}
+  - id: room-story-rug
+    item: A05
+    slot: room-story-rug
+    wall: 
+    room: 2
+    pos: {x: 5.65, y: 0, z: 2.3}
+    yaw: 0
+    age: 0
+    coverSize: {x: 4.95, y: 4.15}
+  objects:
+  - host: room-family-table
+    label: "\u690D\u7269\u753B\u518C"
+    model: {fileID: 3681597020491411896, guid: 2c31ca84eb95ae2409d11950f6656744, type: 3}
+    center: {x: 0.49, y: 0.095}
+    size: {x: 0.34, y: 0.25}
+    onBody: 0
+  - host: room-sofa
+    label: "\u4E9A\u9EBB\u9760\u57AB"
+    model: {fileID: 19610832994136549, guid: 6c574b54bd826b045aba2a889235dfb4, type: 3}
+    center: {x: 0, y: 0}
+    size: {x: 0, y: 0}
+    onBody: 1
+  - host: room-living-cabinet
+    label: "\u4E66\u4E0E\u9676\u74F6"
+    model: {fileID: 3878126843943212961, guid: 8859f2de475810c428c61048052cd0a2, type: 3}
+    center: {x: -0.34, y: 0.025}
+    size: {x: 0.305, y: 0.192}
+    onBody: 0
+  - host: room-desk
+    label: "\u624B\u8FB9\u7684\u4E66"
+    model: {fileID: 8626237942869905657, guid: 31669f27f4ccd1b4cb58ad8851eada44, type: 3}
+    center: {x: 0.48, y: 0.15}
+    size: {x: 0.305, y: 0.192}
+    onBody: 0
+  - host: room-sideboard
+    label: "\u753B\u5177\u6536\u7EB3\u76D2"
+    model: {fileID: 7829741808075755659, guid: a852b954626ad584d87158c10a569a87, type: 3}
+    center: {x: -0.44, y: 0.04}
+    size: {x: 0.272, y: 0.172}
+    onBody: 0
+  - host: room-story-table
+    label: "\u6545\u4E8B\u4E66"
+    model: {fileID: 8626237942869905657, guid: 31669f27f4ccd1b4cb58ad8851eada44, type: 3}
+    center: {x: -0.15, y: 0.08}
+    size: {x: 0.305, y: 0.192}
+    onBody: 0
+  art:
+  - wall: living-south
+    title: "\u94F6\u674F\u62D3\u5370"
+    offset: -1.5149994
+    height: 1.7
+    width: 0.75
+    spanY: 0.95
+  - wall: living-south
+    title: "\u8568\u53F6\u5C0F\u5E45"
+    offset: -0.7149997
+    height: 1.62
+    width: 0.51
+    spanY: 0.72
+  - wall: study-south
+    title: "\u7A97\u8FB9\u690D\u7269\u7814\u4E60"
+    offset: -1.4249997
+    height: 1.66
+    width: 0.51
+    spanY: 0.72
+  - wall: family-south
+    title: "\u4EB2\u5B50\u4F5C\u54C1\u5939\u753B\u6761"
+    offset: -0.8049998
+    height: 1.494
+    width: 1.68
+    spanY: 0.508

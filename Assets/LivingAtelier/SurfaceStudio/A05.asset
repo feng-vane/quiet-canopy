@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8143723c9ebddc346a2e0197c566bfc6, type: 3}
+  m_Name: A05
+  m_EditorClassIdentifier: 
+  id: A05
+  title: "\u5305\u8FB9\u7F16\u7EC7\u5730\u6BEF"
+  description: "\u4F4E\u7ED2\u7EC7\u9762\u56F4\u5408\u5BB6\u5177\u7EC4\uFF0C\u8584\u5305\u8FB9\u8D34\u5408\u5730\u9762\u3002"
+  materials: "\u7F16\u7EC7\u9762\u6599\u3001\u4E9A\u9EBB\u5305\u8FB9"
+  dimensions: "\u6807\u51C6\u5C3A\u5BF8 3.94 \xD7 3.32 \u7C73"
+  placementRule: "\u5BF9\u51C6\u865A\u5F71\u5185\u9732\u51FA\u7684\u5730\u9762\u94FA\u8BBE\uFF0C\u5BB6\u5177\u53EF\u4EE5\u6446\u5728\u6BEF\u9762\u4E0A\u3002"
+  sourceRecord: "\u672C\u5DE5\u7A0B\u5EFA\u6A21 \xB7 SourceArt/AtelierWovenRug.blend"
+  wing: 0
+  prefab: {fileID: 5156085814340331460, guid: c2a58f370357d594b9f060669d446a9d, type: 3}
+  stages: []
+  thumbnail: {fileID: 0}
+  botany:
+    latin: 
+    form: 
+    lightLabel: 
+    habit: 
+    change: 
+    days: 0
+    potScale: 0
+    adultViews: []
+  fusion: 0
+  footprint: {x: 3.94, y: 3.32}
+  height: 0.013
+  wallMounted: 0
+  floorCover: 1
+  mountHeights: {x: 0, y: 0}
+  sockets: []
+  preferredLight: {x: 0, y: 0}
