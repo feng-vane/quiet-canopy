@@ -1,0 +1,25 @@
+QUIET CANOPY / LIVING ATELIER
+Unity source project
+
+Unity Editor: 2022.3.62f3c1
+Rendering: Universal Render Pipeline 14.0.12
+
+Extract the entire ZIP. In Unity Hub, add the extracted folder named
+"Quiet Canopy Unity Project". It contains Assets, Packages and ProjectSettings.
+The first import may take a few minutes while Unity resolves dependencies.
+
+Main scene:
+    Assets/LivingAtelier/Scenes/LivingAtelier_V3.unity
+
+The scene is also enabled in Build Settings. Open the scene and click Play
+to enter the exhibition. Use W/A/S/D to walk, the mouse to look, and G to
+call the butterfly guide. Esc opens the in-project help and controls.
+
+Unity assets are under Assets/LivingAtelier. Art contains models and textures;
+Prefabs, Fusion and Herbarium contain reusable objects and specimens;
+SurfaceStudio contains room layout data; Scripts contains the code.
+Editable Blender models are included separately in SourceArt; Unity imports
+their FBX counterparts from Assets and can inspect them without Blender.
+
+Asset credits: Third-party asset credits.csv and
+Assets/StreamingAssets/GalleryReferences/Exhibit-sources.md.
